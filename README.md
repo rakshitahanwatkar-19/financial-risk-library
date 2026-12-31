@@ -125,11 +125,11 @@ change, and submit a pull request with focused changes and relevant tests.
 ## Ownership and attribution
 
 The project identifier and source code in this repository belong to
-[@rakshitahanwatkar-19](https://github.com/rakshitahanwatkar-19). If you use,
-adapt, or share this project, please credit the owner and link back to this
-repository. Contributors are welcome; contributions do not remove the
-attribution request.
+[@rakshitahanwatkar-19](https://github.com/rakshitahanwatkar-19). Anyone
+wishing to reuse, adapt, or redistribute this project must credit the owner
+and link back to this repository.
 
-No separate license has been added to this repository. Please contact the
-owner about permissions beyond viewing, contributing to, and providing
-attributed use of the project.
+No license has been added. Public availability does not grant permission to
+reuse or redistribute the code; please contact the owner to request permission.
+Open contributions are welcome, and contributions do not remove the
+attribution requirement.
